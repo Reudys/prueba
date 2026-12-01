@@ -1,7 +1,7 @@
 const mensaje = "¡Mi entorno JavaScript funciona!";
 
 console.log(mensaje);
-console.log("Segundo cambio en mi proyecto");
+console.log("Mensaje desde la rama B");
 
 function saludar(nombre) {
   return `¡Hola, ${nombre}!`;
